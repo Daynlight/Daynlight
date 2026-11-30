@@ -51,28 +51,3 @@
   </table>
 </div>
 
-<div align=center>
-  <h2>Special mention</h2>
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/LamaInPijamas">
-          <img height="200" src="https://avatars.githubusercontent.com/u/171052405?v=4" /><br>
-          <h3>LamaInPijama</h3>
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://github.com/Morekx0">
-          <img height="200" src="https://avatars.githubusercontent.com/u/77542255?v=4" /><br>
-          <h3>Morekx0</h3>
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://github.com/vexinom">
-          <img height="200" src="https://avatars.githubusercontent.com/u/130923769?v=4" /><br>
-          <h3>vexinom</h3>
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
